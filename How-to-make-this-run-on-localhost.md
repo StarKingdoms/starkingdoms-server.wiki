@@ -4,7 +4,8 @@ organized by file
 
 for linux
 
-**index.js**
+## index.js
+
 Comment out these lines:
 
 ![image](https://user-images.githubusercontent.com/36366790/116629483-59c38c00-a91f-11eb-891f-8ee7c186981b.png)
@@ -17,7 +18,7 @@ to:
 
 ![image](https://user-images.githubusercontent.com/36366790/116629601-9099a200-a91f-11eb-9235-56f756b3f256.png)
 
-**client.js**
+## client.js
 
 Change:
 
